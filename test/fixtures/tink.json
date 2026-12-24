@@ -1,0 +1,222 @@
+{
+ "note": "Made with Google's own Tink library (Python). Throwaway keys.",
+ "body": "[{\"data\":{\"operation\":\"UPSERT\",\"dataType\":\"heart-rate\"}}]",
+ "cases": [
+  {
+   "keyset": {
+    "primaryKeyId": 210187173,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaILwWzZB8E67drsDGaqqLFnuwErHD/QFVJ36dlAq/WWSsIiBPwzBDovRaz7cd+ZsiWvCOf/iyUfZHHvcKvwl2yoH+Ag==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 210187173,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "AQyHM6UwRQIhANUNCLYW2UVI7ApUVgIlYsSRrExGUA5KAIlgD3GQ4PNCAiBk+zVAJXsfLgWuyDWbVUEkp2KKPJE7eQNboVtU5YMrQw=="
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 1130492753,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaIC54OqR3FvMYFdIo7MgVFH7EC21I7A2gPCL2EOozSH75IiC5Csc3gRUVvVlulc8cZtyrBRjgjIBOh9Nkl1Q33tMTpQ==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 1130492753,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "AUNh81EwRQIgHWX0vR6d+sGhI+5zflxqr0XMkhyb1bUx4jG8lDpYXo0CIQC7cOIHj10LF0jtGxPf7omfNqo76VA7ixo63dHL+CkfgA=="
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 380069218,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaIDkK0Y4rCveoAWiCBfzBDSOOX9rjcRrdbwZgf/tVV6XmIiDeUr/ZUhPqufQKl8K+15OH+JLAbwlyzCNvapdR2IE0bg==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 380069218,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "ARanZWIwRAIgVYq1WQWiNvHBR2LogEOhQNUaOFkqCiDRwzZ1djSDRjwCIGijMThWfPnYQQBf0Z9lhN62wACfwBtxfY74mcoTq8aU"
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 858909647,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaINGoMtRDBQlWGrGWk1UIE/ZDR1OoPruVrEZKxvuQTP0dIiDUfOfCdpD6UY1orK0qXd4ex3VF/b+XnD3yXf3x81Rjxg==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 858909647,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "ATMx688wRgIhAKMZXSU4fvALAERv5HrCbzy3L7CJdh0UA2jYrSG9/DguAiEA5GQWkuiTxC9uOvarWxXJCZYCd90mlxyUQi4M6CVVPMU="
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 2096201335,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaIMRXCtxS7MhN8FsQXhH3hB27UKZL0a31WBus30H+1mPEIiAUfsSWe5scbWaEuHGZliRkiv11L+tBIBFKB3v5ahH3/w==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 2096201335,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "AXzxfncwRgIhAOk3q17h5+RQG5jvYuV7mL2mej1Q0tctf0/rV72/gOt/AiEA6xImaxvCkzchCz9xWfA+GqEjcZBWWxcnmkzluq6aAKY="
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 408539233,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaIDBRJ7GZBqZAw49U5fj+tqH8eaoIsUi1BlJV+I37ZJDAIiAFdp6PNdWH96xpTbNbdcOVJUXIjp4NQ0j6rZky2Im8vw==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 408539233,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "ARhZ0GEwRQIgNfBCZM7LuPUpUU6kQdz2lOm8Ajrp8AN4d2P+/FXCOf4CIQDYePg9+dxlxivRvVsInGoA7+bBLKazf/8QAaueZckgXw=="
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 400388497,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaIOHPnQtX6y1Oe4vTWuEUHQWVUDmKBgnvXxXKs3KlYalyIiADXy8anNJAosI4ZSEYUpBCYEHSuBp0xVEYl3Oc4dDHHg==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 400388497,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "ARfdcZEwRQIgbWujopPPCD5o0bkiuja0Dd0L5kCcO3bmiLnernFyEWYCIQDP30GRgrCKipjIHQv7vPEtb9WiparE2OQkPdF6X6V/oA=="
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 272968826,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaIDGqr2s0yBqSASPwMl1mBfJO1p81QK2YMkA3xh2QspIbIiADSoIwPn2HIZeDIf0HCp1Cq3tlCpg1lHeZIjA4KDKioA==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 272968826,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "ARBFLHowRQIgTA43sJVUQJyN2rTAzbSAZ5sgFt7M6QsARIm110dFCgYCIQCMvoDFX3EBZx+hOzl4AWEEkwKnyiwlOfpAqHHvRLpfWA=="
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 143964081,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaIGgPmCZvIQeLznP7vN8HyEszOBl8JjtFx7Ae2xge18COIiDmSl/dl1rQwD4gJugPNkW6nP/IFdOcCfw7VqaD0MYxMg==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 143964081,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "AQiUt7EwRgIhAL+R46zbVBfdy+buZrSLBZu0Zt6bvdVN2cEaLyOApL1xAiEA4EhU4FNaF8FjN9oO2fF0YYMRKf88Bke2LOdBYbRvo3U="
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 701181946,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaIPNrLg5zPh/ODwsYmgb0fvrlfrSu+wvQIho2qzoar4T9IiCWTk1PYraVVglokf0J3KvW5ZqbR1DjuXFK8/xULgd09w==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 701181946,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "ASnLL/owRgIhANO2/9RpDkjeD3phA6ZhwywO13H3tG6sS1RQnCPnwalLAiEAnAmjqFCZYoU7J3krD6hVLgS7Mt49s2pEpnd7BXJ4/dc="
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 1840294277,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaIDqWXQRp4BFbJcZOjydIJtAZW5hibukppnT//YRu7eo+IiA45C37ul9yp24Njlf0oa3dw19EepuA8jB1bQT8AjBSDw==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 1840294277,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "AW2wqYUwRQIgRx/RQ7sO2iOBvwrC518C6wFww8PQspEOvY1pBfj59xACIQCUhblxkDD/DcXDJ5T3I6ZEVWfo0d6YqRdhhcC03giiUw=="
+  },
+  {
+   "keyset": {
+    "primaryKeyId": 400309323,
+    "key": [
+     {
+      "keyData": {
+       "typeUrl": "type.googleapis.com/google.crypto.tink.EcdsaPublicKey",
+       "value": "EgYIAxACGAIaIFcVbVhI7HkvCMlSXSOQk1DRFwttrCRkMZZDJOYKj72eIiDpVQ5CmD/kESr3cNZncQHBZaWinb3/3hjIYvAS3oOegw==",
+       "keyMaterialType": "ASYMMETRIC_PUBLIC"
+      },
+      "status": "ENABLED",
+      "keyId": 400309323,
+      "outputPrefixType": "TINK"
+     }
+    ]
+   },
+   "signature": "ARfcPEswRQIgBe+uls0/f+CDKgClL97eSnwx2bA0G2Iyy+Bhzi8ffesCIQCW0Q6wHE0Ka2x+YZThaKICIlscGavARmuy/MyJ2vJciA=="
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.wrangler/
+.access-code*
+.dev.vars*
+.env*
+client_secret*.json

@@ -1,0 +1,25 @@
+// One Worker, one Durable Object (the family) and one KV namespace (app sign-ins). No account ID and no KV ID
+// on purpose: Wrangler uses the account you are logged in to and creates the storage on the first deploy.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "my-family-health",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "kv_namespaces": [{ "binding": "OAUTH_KV" }],
+  "durable_objects": {"bindings": [{"name": "FAMILY", "class_name": "Family"}]},
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["Family"]}],
+  "ratelimits": [{"name": "LOGIN_LIMIT", "namespace_id": "1001", "simple": {"limit": 30, "period": 60}}],
+  "vars": {
+    // Only used when alerts are switched on (docs/AUTOMATIONS.md). Add a person's ID to give them their own limits:
+    // {"default":{"high":120,"low":40},"mom":{"high":110,"low":45}}
+    "ALERT_RULES": "{\"default\":{\"high\":120,\"low\":40}}",
+    "ALERT_COOLDOWN_MINUTES": "60"
+  },
+  // Off because request logs would record Google's one-time codes.
+  "observability": { "enabled": false }
+  // Secrets, set by `npm run setup`: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, TOKEN_KEY, ACCESS_CODE.
+  // Optional, for alerts: GOOGLE_WEBHOOK_SECRET, ALERT_URL, ALERT_TOKEN.
+}
